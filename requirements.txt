@@ -1,0 +1,6 @@
+streamlit
+bcrypt
+vaderSentiment
+plotly
+textblob
+fpdf2
